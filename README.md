@@ -1,6 +1,8 @@
 <!-- W16-SECTION -->
 # ShopAssist AI — W16: Agentic Support Assistant
 
+[**Open website**](https://rameshwor34.github.io/ShopAssist-W16-Agentic-Support/)
+
 W16 extends the W15 assistant with a bounded agentic loop. The W15 `POST /chat` pipeline is unchanged; the new feature is served by `POST /agent/chat`.
 
 ![W16 architecture](docs/architecture.png)
